@@ -48,6 +48,79 @@ run() { printf '%s' "$(jq -n --arg c "$1" '{tool_input:{command:$c}}')" | CLAUDE
 [ "$(run 'git push --force-with-lease origin claude/x')" = 0 ] || fail "hook blocked --force-with-lease"
 [ "$(run 'git push origin main')" = 2 ] || fail "hook allowed a push to main"
 [ "$(run 'git push -f origin claude/x')" = 2 ] || fail "hook allowed a force-push"
+# The same hook, with the project on main: a push that names no branch, or names HEAD, pushes main.
+mkdir "$tmp/onmain"; (cd "$tmp/onmain" && git init -q -b main .)
+run_on_main() { printf '%s' "$(jq -n --arg c "$1" '{tool_input:{command:$c}}')" | CLAUDE_PROJECT_DIR="$tmp/onmain" "$tmp/repo/.claude/hooks/guard-git.sh" 2>/dev/null && echo 0 || echo $?; }
+# One command per line; every push in a line is judged on its own arguments.
+while IFS= read -r c; do [ "$(run "$c")" = 0 ] || fail "on a feature branch the hook blocked: $c"; done <<'CASES'
+git push -u origin claude/x
+git push --force-with-lease origin claude/x
+git push --force-with-lease=claude/x origin claude/x
+git push --force-if-includes --force-with-lease origin claude/x
+git push
+git push origin HEAD
+git push -u origin HEAD 2>&1 | tail -5
+git commit -m "push the main button"
+git commit -m "docs: how to git push to a branch" && git push -u origin claude/x
+git push origin fix/main-menu
+git push origin claude/x:refs/heads/claude/x
+git stash push -m wip
+git push --tags origin claude/x
+git push --follow-tags -u origin docs/x
+git push -q -u origin claude/x > /dev/null 2>&1
+git status && git log --oneline main..HEAD
+git fetch origin main && git rebase origin/main
+git -C . push -u origin claude/x
+CASES
+while IFS= read -r c; do [ "$(run "$c")" = 2 ] || fail "on a feature branch the hook allowed: $c"; done <<'CASES'
+git push origin main
+git push origin master
+git push -f origin claude/x
+git push --force origin claude/x
+git push origin claude/x --force
+git push origin main && echo push done
+git push origin main; git stash push
+git add -A && git commit -m x && git push origin main
+git push origin HEAD:main
+git push origin HEAD:refs/heads/main
+git push origin +claude/x
+git push origin +HEAD:claude/x
+git push -uf origin claude/x
+git push -fu origin claude/x
+git push --force-if-includes --force origin claude/x
+git push --mirror origin
+git push --all origin
+git push origin "main"
+git push origin 'main'
+git push origin refs/heads/main
+git push origin claude/x:refs/heads/main
+git push --delete origin old
+git push origin -d old
+git push origin :old
+git push --prune origin
+git -C . push origin main
+git --no-pager push origin main
+cd sub && git push origin main
+(git push origin main)
+echo $(git push origin main)
+git push origin main>push.log
+git push origin claude/x && git push origin main
+CASES
+while IFS= read -r c; do [ "$(run_on_main "$c")" = 0 ] || fail "on main the hook blocked: $c"; done <<'CASES'
+git stash push
+git log origin/main --oneline
+CASES
+while IFS= read -r c; do [ "$(run_on_main "$c")" = 2 ] || fail "on main the hook allowed: $c"; done <<'CASES'
+git push
+git push origin
+git push -u origin
+git push 2>&1 | tail -5
+git push origin 2>/dev/null
+git push origin > /dev/null
+git push origin HEAD
+git push -u origin HEAD
+git push origin @
+CASES
 ok "the guard hook"
 
 # 6. the workflow parses and its stages are wired (stubbed agents)
