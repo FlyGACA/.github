@@ -17,6 +17,7 @@ they work for any FlyGACA repository, not one project.
 
 ```bash
 starter-kit/selftest.sh     # installer, hook, workflow and templates; needs bash, jq, node and python3 with PyYAML
+node --test test/           # the gate's unit tests and the workflow-policy tests; run after changing scripts/, a workflow or a template
 ```
 
 ## Rules
