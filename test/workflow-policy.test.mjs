@@ -83,4 +83,7 @@ test('gate jobs are bounded and serialized', () => {
 test('dependabot keeps the pins current', () => {
   const config = read('.github/dependabot.yml');
   assert.match(config, /package-ecosystem:\s*github-actions/);
+  // "/" covers .github/workflows only; the starter templates carry pins too and sit outside it.
+  assert.match(config, /^\s+-\s+\/\s*$/m, 'the repository root (.github/workflows) must stay covered');
+  assert.match(config, /^\s+-\s+\/workflow-templates\s*$/m, 'the starter templates must be covered');
 });
