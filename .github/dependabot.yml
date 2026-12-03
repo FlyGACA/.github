@@ -3,7 +3,11 @@
 version: 2
 updates:
   - package-ecosystem: github-actions
-    directory: /
+    # "/" means .github/workflows. The starter templates live outside it, so they are named here:
+    # without that line nothing looks at their pins.
+    directories:
+      - /
+      - /workflow-templates
     schedule:
       interval: weekly
     groups:
