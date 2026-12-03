@@ -1,0 +1,48 @@
+name: Sync labels
+
+# Pushes .github/labels.yml to one or more repositories. Run it by hand from the
+# Actions tab. With no input it updates this repository only, using the job's own
+# token. To reach other repositories, add an organization secret ORG_LABELS_TOKEN
+# (fine-grained PAT, Issues: read and write on the target repositories) and pass
+# their names in the `repos` input.
+on:
+  workflow_dispatch:
+    inputs:
+      repos:
+        description: "Comma-separated repositories (owner/name). Empty = this repository."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sync-labels
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m pip install --user pyyaml
+      - name: Create or update labels
+        env:
+          GH_TOKEN: ${{ secrets.ORG_LABELS_TOKEN || github.token }}
+          REPOS: ${{ inputs.repos || github.repository }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, yaml
+          labels = yaml.safe_load(open('.github/labels.yml'))
+          repos = [r.strip() for r in os.environ['REPOS'].split(',') if r.strip()]
+          for repo in repos:
+              for label in labels:
+                  subprocess.run(
+                      ['gh', 'label', 'create', label['name'], '--repo', repo,
+                       '--color', str(label['color']),
+                       '--description', label.get('description', ''), '--force'],
+                      check=True)
+              print(f"synced {len(labels)} labels to {repo}")
+          PY
