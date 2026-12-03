@@ -36,6 +36,28 @@ mkdir "$tmp/repo2"; echo "mine" > "$tmp/repo2/CLAUDE.md"; printf 'node_modules/\
 head -1 "$tmp/repo2/.gitignore" | grep -qx 'node_modules/' || fail ".gitignore was reordered"
 ok "existing files are kept"
 
+# 3b. .gitignore edge cases: a last line with no newline, CRLF line endings, a dangling symlink in the way
+mkdir "$tmp/repo3"; printf 'node_modules/\n.env' > "$tmp/repo3/.gitignore"
+"$here/install.sh" "$tmp/repo3" > /dev/null
+grep -qx '\.env' "$tmp/repo3/.gitignore" || fail "the last .gitignore line was glued to an added line"
+grep -qx 'CLAUDE.local.md' "$tmp/repo3/.gitignore" || fail ".gitignore lines after an unterminated last line"
+[ "$(wc -l < "$tmp/repo3/.gitignore" | tr -d ' ')" = 4 ] || fail ".gitignore should have exactly four lines"
+mkdir "$tmp/repo4"; printf 'CLAUDE.local.md\r\n.claude/settings.local.json\r\n' > "$tmp/repo4/.gitignore"
+cp "$tmp/repo4/.gitignore" "$tmp/gitignore.crlf"
+"$here/install.sh" "$tmp/repo4" > /dev/null
+cmp -s "$tmp/gitignore.crlf" "$tmp/repo4/.gitignore" || fail "a CRLF .gitignore that has the lines was changed"
+mkdir "$tmp/repo5"; ln -s "$tmp/outside-the-repo.md" "$tmp/repo5/CLAUDE.md"
+"$here/install.sh" "$tmp/repo5" > "$tmp/install5.log"
+[ ! -e "$tmp/outside-the-repo.md" ] || fail "the installer wrote through a dangling symlink"
+grep -q '^skip   CLAUDE.md' "$tmp/install5.log" || fail "a dangling symlink was not reported as skipped"
+ok ".gitignore and symlink edge cases"
+
+# 3c. a branch name with a slash reaches the CI workflow
+mkdir "$tmp/repo6"
+"$here/install.sh" "$tmp/repo6" --stack python --branch release/1.0 > /dev/null || fail "a branch name with a slash broke the install"
+grep -q 'branches: \[release/1.0\]' "$tmp/repo6/.github/workflows/ci.yml" || fail "--branch release/1.0 was not applied"
+ok "branch names with a slash"
+
 # 4. bad input is refused
 "$here/install.sh" "$tmp/nope" >/dev/null 2>&1 && fail "a missing target was accepted"
 "$here/install.sh" "$tmp/repo" --stack ruby >/dev/null 2>&1 && fail "an unknown stack was accepted"
