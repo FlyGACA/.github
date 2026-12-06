@@ -36,6 +36,12 @@ Use FlyGACA for regulatory study, Captain Adel for bilingual questions with sour
 
 اختر فلاي قاكا لدراسة اللوائح، أو كابتن عادل للأسئلة بالعربية والإنجليزية، أو المعرض لاستكشاف المواد البصرية، أو C172 لنموذج الطائرة التعليمي ثلاثي الأبعاد. دليل الطيار الخاص مسودة تحريرية بالعربية والإنجليزية.
 
+- **فلاي قاكا**: منصة تعليمية للطيران بالعربية والإنجليزية للطيارين والطلاب.
+- **كابتن عادل**: مساعد تعليمي يجيب من نص اللائحة نفسه مع رقم المادة، أو يعتذر.
+- **C172**: توأم رقمي تعليمي لطائرة سيسنا 172N بأشكال كتاب ودليل تدريب بالعربية والإنجليزية.
+- **حقيبة الطيار (FlightBag)**: رفيق دراسة للطيارين بالعربية والإنجليزية، قيد الإعداد.
+- **تطبيقات iOS**: تطبيقات دراسة أصلية، قيد الاختبار.
+
 </div>
 
 ## Showcase: Cessna 172N digital twin
@@ -47,6 +53,8 @@ Use FlyGACA for regulatory study, Captain Adel for bilingual questions with sour
 **1,198 named parts** · six-degree-of-freedom flight model · three flight lessons · figures in English and Arabic
 
 <sub>Educational approximation. Not certified for flight, maintenance or training.</sub>
+
+<p dir="rtl"><sub>تقريب تعليمي، وليس معتمداً للطيران أو الصيانة أو التدريب.</sub></p>
 
 </div>
 
