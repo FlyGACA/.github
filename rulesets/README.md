@@ -41,3 +41,9 @@ organization rulesets go under the organization's Settings; whether your plan in
 to say, and an organization ruleset also needs a repository condition, for example
 `"repository_name": { "include": ["~ALL"], "exclude": [] }` next to `ref_name`. I could not test an import from here
 (rulesets are settings, and settings are the owner's to change), so check the preview GitHub shows before you save.
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+Default-branch rules shared across a Saudi organisation, so every repository is protected the same way, the consistency Vision 2030 asks of maturing local teams.

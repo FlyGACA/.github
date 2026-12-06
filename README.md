@@ -44,3 +44,9 @@ Never open a public issue for a vulnerability: use this repository's **Security*
 Released under the [MIT License](LICENSE).
 
 FlyGACA is an independent educational project, not affiliated with, endorsed by, or operated by the General Authority of Civil Aviation (GACA) or the Government of Saudi Arabia. GACA ([gaca.gov.sa](https://gaca.gov.sa)) is always the authoritative source.
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+Open documentation and community standards from a Saudi team, doing our small part for the knowledge-based economy that Vision 2030 describes.
