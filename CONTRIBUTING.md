@@ -30,3 +30,9 @@ FlyGACA's AI agents ("Wakers") work under one organization-wide handbook: `FlyGA
 ## Code of conduct
 
 By taking part you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+One contribution guide for the whole organisation, so helping a Saudi aviation project works the same everywhere, the openness Vision 2030 encourages.
