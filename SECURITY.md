@@ -16,3 +16,11 @@ All repositories in the [FlyGACA](https://github.com/FlyGACA) organization and t
 ## الإبلاغ عن ثغرة أمنية
 
 يرجى عدم فتح بلاغ عام. استخدم زر **Report a vulnerability** في تبويب Security للمستودع، أو راسلنا على **i@flygaca.com**.
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+Organisation-wide vulnerability reporting, because every Saudi service we run should be as safe as Vision 2030 expects.
+
+إبلاغ عن الثغرات على مستوى المنظمة كلها، لأن كل خدمة سعودية نشغلها يجب أن تكون آمنة كما تتوقع رؤية 2030.
