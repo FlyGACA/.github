@@ -1,56 +1,66 @@
 <div align="center">
 
-# ✈️ FlyGACA
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="FlyGACA, the Saudi Aviation Library. مكتبة الطيران السعودية"></picture>
 
-**مكتبة الطيران السعودية** · **The Saudi Aviation Library**
+<a href="https://flygaca.com"><img src="https://img.shields.io/badge/web-flygaca.com-2c7da0?style=for-the-badge" alt="web: flygaca.com"></a>
+<a href="https://captadel.com"><img src="https://img.shields.io/badge/ask-Captain_Adel-3f9c9a?style=for-the-badge" alt="ask: Captain Adel"></a>
+<a href="https://gallery.flygaca.com"><img src="https://img.shields.io/badge/see-Gallery-4fae92?style=for-the-badge" alt="see: Gallery"></a>
+<a href="https://c172.flygaca.com"><img src="https://img.shields.io/badge/fly-C172_in_3D-73c08f?style=for-the-badge" alt="fly: C172 in 3D"></a>
 
-Independent, bilingual (English / العربية) tools and learning resources for Saudi civil aviation — built around the GACAR regulations.
-
-[flygaca.com](https://flygaca.com) · [Captain Adel](https://captadel.com) · [Gallery](https://gallery.flygaca.com) · [C172](https://c172.flygaca.com)
-
-</div>
-
----
-
-## Choose a learning resource
-
-<div dir="rtl" align="right">
-
-اختر فلاي قاكا لدراسة اللوائح، أو كابتن عادل للأسئلة بالعربية والإنجليزية، أو المعرض لاستكشاف المواد البصرية، أو C172 لنموذج الطائرة التعليمي ثلاثي الأبعاد.
+Independent, bilingual (English / العربية) tools and learning resources for Saudi civil aviation, built around the GACAR regulations.
 
 </div>
 
-Use FlyGACA for regulatory study, Captain Adel for bilingual questions with source citations, Gallery for aviation learning graphics and artwork, and C172 for the educational 3D aircraft model.
+<div dir="rtl" align="right">
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
-<img src="assets/architecture-light.svg" width="720" alt="How the FlyGACA projects connect: the GACAR regulations feed the FlyGACA web platform and the Captain Adel assistant, which feed the native iOS apps; the Saudi eAIP feeds the saudi-airspace dataset, which together with the C172 model feeds FlightBag; Gallery is a separate visual library.">
-</picture>
+أدوات ومصادر تعليمية مستقلة وثنائية اللغة للطيران المدني في المملكة العربية السعودية، مبنية على لوائح الطيران المدني (GACAR).
 
-## What we build
+</div>
 
-| Project | What it is |
-| --- | --- |
-| **FlyGACA** | Arabic and English aviation learning platform — [flygaca.com](https://flygaca.com) |
-| **Captain Adel** | Bilingual aviation learning assistant with source citations and flight calculations — [captadel.com](https://captadel.com) |
-| **FlyGACA Family** | The independent, bilingual educational ecosystem for Saudi civil aviation |
-| **Private Pilot Handbook** | English and Arabic private pilot (PPL) handbook, an editorial draft inside FlightBag |
-| **FlightBag** | English–Arabic pilot study companion in preparation |
-| **iOS** | Native iOS study apps, in testing |
-| **Gallery** | Aviation learning graphics, artwork, wallpapers and video — [gallery.flygaca.com](https://gallery.flygaca.com) |
-| **C172** | Educational 3D model of a 1979 Cessna 172N — [c172.flygaca.com](https://c172.flygaca.com) |
+## What we build · ما نقدّمه
+
+<div align="center">
+
+<a href="https://flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flygaca-dark.svg"><img src="assets/card-flygaca-light.svg" width="32%" alt="FlyGACA: Arabic and English aviation learning platform (flygaca.com)"></picture></a>
+<a href="https://captadel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-captadel-dark.svg"><img src="assets/card-captadel-light.svg" width="32%" alt="Captain Adel: Bilingual learning assistant with source citations and flight maths (captadel.com)"></picture></a>
+<a href="https://gallery.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gallery-dark.svg"><img src="assets/card-gallery-light.svg" width="32%" alt="Gallery: Aviation learning graphics, artwork, wallpapers and video (gallery.flygaca.com)"></picture></a>
+<a href="https://c172.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-c172-dark.svg"><img src="assets/card-c172-light.svg" width="32%" alt="C172: Educational 3D model of a 1979 Cessna 172N (c172.flygaca.com)"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flightbag-dark.svg"><img src="assets/card-flightbag-light.svg" width="32%" alt="FlightBag: English–Arabic pilot study companion (In preparation)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ios-dark.svg"><img src="assets/card-ios-light.svg" width="32%" alt="iOS apps: Native iOS study apps (In testing)"></picture>
+
+</div>
+
+Use FlyGACA for regulatory study, Captain Adel for bilingual questions with source citations, Gallery for aviation learning graphics and artwork, and C172 for the educational 3D aircraft model. The **Private Pilot Handbook** (PPL), in English and Arabic, is an editorial draft inside FlightBag.
 
 <div dir="rtl" align="right">
 
-## ما نقدّمه
+اختر فلاي قاكا لدراسة اللوائح، أو كابتن عادل للأسئلة بالعربية والإنجليزية، أو المعرض لاستكشاف المواد البصرية، أو C172 لنموذج الطائرة التعليمي ثلاثي الأبعاد. دليل الطيار الخاص مسودة تحريرية بالعربية والإنجليزية.
 
-أدوات ومصادر تعليمية مستقلة وثنائية اللغة للطيران المدني في المملكة العربية السعودية، مبنية على لوائح الطيران المدني (GACAR):
+</div>
 
-- **فلاي قاكا** — منصة تعليمية للطيران بالعربية والإنجليزية للطيارين والطلاب.
-- **كابتن عادل** — مساعد تعليمي يجيب من نص اللائحة نفسه مع رقم المادة، أو يعتذر.
-- **دليل الطيار الخاص** — مسودة تحريرية بالعربية والإنجليزية لرخصة الطيار الخاص (PPL).
-- **C172** — توأم رقمي تعليمي لطائرة سيسنا 172N بأشكال كتاب ودليل تدريب بالعربية والإنجليزية.
+## Showcase: Cessna 172N digital twin
+
+<div align="center">
+
+<a href="https://github.com/FlyGACA/C172"><img src="https://github.com/FlyGACA/C172/raw/main/08_realistic_digital_twin/docs/renders/phase8_front_quarter.png" width="100%" alt="Render of the FlyGACA Cessna 172N 3D model"></a>
+
+**1,198 named parts** · six-degree-of-freedom flight model · three flight lessons · figures in English and Arabic
+
+<sub>Educational approximation. Not certified for flight, maintenance or training.</sub>
+
+</div>
+
+<details>
+<summary><b>See a labelled book figure</b></summary>
+<br>
+<img src="https://github.com/FlyGACA/C172/raw/main/09_book_figures/out/preview/aircraft-exterior.en.png" width="100%" alt="Book figure: major components of the aircraft">
+</details>
+
+## How it connects
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg"><img src="assets/architecture-light.svg" width="720" alt="How the FlyGACA projects connect, from official GACA sources to data, models and products"></picture>
 
 </div>
 
@@ -58,10 +68,10 @@ Use FlyGACA for regulatory study, Captain Adel for bilingual questions with sour
 
 | Repository | What it is |
 | --- | --- |
-| [FlyGACA-Family](https://github.com/FlyGACA/FlyGACA-Family) | The public directory of the ecosystem: products, repositories and source-of-truth rules |
-| [C172](https://github.com/FlyGACA/C172) | The Cessna 172N digital twin: Blender model, flight model, book figures and handbook |
-| [scout](https://github.com/FlyGACA/scout) | Claude Code setup, ad-operations guardrails and the content gate |
-| [.github](https://github.com/FlyGACA/.github) | This profile, the community health defaults, workflow templates and the starter kit |
+| [**FlyGACA-Family**](https://github.com/FlyGACA/FlyGACA-Family) | The public directory of the ecosystem: products, repositories and source-of-truth rules |
+| [**C172**](https://github.com/FlyGACA/C172) | The Cessna 172N digital twin: Blender model, flight model, book figures and handbook |
+| [**scout**](https://github.com/FlyGACA/scout) | Claude Code setup, ad-operations guardrails and the content gate |
+| [**.github**](https://github.com/FlyGACA/.github) | This profile, the community health defaults, workflow templates and the starter kit |
 
 The [public repository directory](https://github.com/FlyGACA/FlyGACA-Family/blob/main/REPOSITORIES.md) identifies the purpose and lifecycle of each one. Product code stays private.
 
@@ -76,8 +86,10 @@ The [public repository directory](https://github.com/FlyGACA/FlyGACA-Family/blob
 
 [Instagram](https://www.instagram.com/flygaca) · [LinkedIn](https://www.linkedin.com/company/flygaca) · [Snapchat](https://www.snapchat.com/@flygaca) · [Facebook](https://www.facebook.com/@flygaca)
 
-<sub dir="rtl">فلاي قاكا مشروع تعليمي مستقل، وغير تابع للهيئة العامة للطيران المدني (GACA)، والهيئة هي المصدر الرسمي.</sub>
+---
 
-<sub>FlyGACA is an independent educational project, not affiliated with the General Authority of Civil Aviation (GACA). GACA (gaca.gov.sa) is always the authoritative source.</sub>
+<p dir="rtl"><sub>فلاي قاكا مشروع تعليمي مستقل، وغير تابع للهيئة العامة للطيران المدني (GACA)، والهيئة هي المصدر الرسمي.</sub></p>
+
+<sub>FlyGACA is an independent educational project, not affiliated with the General Authority of Civil Aviation (GACA). <a href="https://gaca.gov.sa">GACA (gaca.gov.sa)</a> is always the authoritative source.</sub>
 
 </div>
