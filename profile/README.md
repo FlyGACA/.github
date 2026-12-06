@@ -100,4 +100,7 @@ The [public repository directory](https://github.com/FlyGACA/FlyGACA-Family/blob
 
 <sub>FlyGACA is an independent educational project, not affiliated with the General Authority of Civil Aviation (GACA). <a href="https://gaca.gov.sa">GACA (gaca.gov.sa)</a> is always the authoritative source.</sub>
 
+<sub>🇸🇦 صنع في المملكة العربية السعودية</sub><br />
+<sub>Independent Saudi makers, sharing our work in the spirit of the knowledge economy Vision 2030 describes</sub>
+
 </div>
