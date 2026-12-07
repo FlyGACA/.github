@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="FlyGACA, the Saudi Aviation Library. مكتبة الطيران السعودية"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/banner-light.svg" width="100%" alt="FlyGACA, the Saudi Aviation Library. مكتبة الطيران السعودية"></picture>
 
 <a href="https://flygaca.com"><img src="https://img.shields.io/badge/web-flygaca.com-2c7da0?style=for-the-badge" alt="web: flygaca.com"></a>
 <a href="https://captadel.com"><img src="https://img.shields.io/badge/ask-Captain_Adel-3f9c9a?style=for-the-badge" alt="ask: Captain Adel"></a>
@@ -21,12 +21,12 @@ Independent, bilingual (English / العربية) tools and learning resources f
 
 <div align="center">
 
-<a href="https://flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flygaca-dark.svg"><img src="assets/card-flygaca-light.svg" width="32%" alt="FlyGACA: Arabic and English aviation learning platform (flygaca.com)"></picture></a>
-<a href="https://captadel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-captadel-dark.svg"><img src="assets/card-captadel-light.svg" width="32%" alt="Captain Adel: Bilingual learning assistant with source citations and flight maths (captadel.com)"></picture></a>
-<a href="https://gallery.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gallery-dark.svg"><img src="assets/card-gallery-light.svg" width="32%" alt="Gallery: Aviation learning graphics, artwork, wallpapers and video (gallery.flygaca.com)"></picture></a>
-<a href="https://c172.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-c172-dark.svg"><img src="assets/card-c172-light.svg" width="32%" alt="C172: Educational 3D model of a 1979 Cessna 172N (c172.flygaca.com)"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flightbag-dark.svg"><img src="assets/card-flightbag-light.svg" width="32%" alt="FlightBag: English–Arabic pilot study companion (In preparation)"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ios-dark.svg"><img src="assets/card-ios-light.svg" width="32%" alt="iOS apps: Native iOS study apps (In testing)"></picture>
+<a href="https://flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-flygaca-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-flygaca-light.svg" width="32%" alt="FlyGACA: Arabic and English aviation learning platform (flygaca.com)"></picture></a>
+<a href="https://captadel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-captadel-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-captadel-light.svg" width="32%" alt="Captain Adel: Bilingual learning assistant with source citations and flight maths (captadel.com)"></picture></a>
+<a href="https://gallery.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-gallery-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-gallery-light.svg" width="32%" alt="Gallery: Aviation learning graphics, artwork, wallpapers and video (gallery.flygaca.com)"></picture></a>
+<a href="https://c172.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-c172-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-c172-light.svg" width="32%" alt="C172: Educational 3D model of a 1979 Cessna 172N (c172.flygaca.com)"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-flightbag-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-flightbag-light.svg" width="32%" alt="FlightBag: English–Arabic pilot study companion (In preparation)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-ios-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-ios-light.svg" width="32%" alt="iOS apps: Native iOS study apps (In testing)"></picture>
 
 </div>
 
@@ -68,7 +68,7 @@ Use FlyGACA for regulatory study, Captain Adel for bilingual questions with sour
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg"><img src="assets/architecture-light.svg" width="720" alt="How the FlyGACA projects connect, from official GACA sources to data, models and products"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/architecture-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/architecture-light.svg" width="720" alt="How the FlyGACA projects connect, from official GACA sources to data, models and products"></picture>
 
 </div>
 
