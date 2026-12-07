@@ -25,22 +25,40 @@ Independent, bilingual (English / العربية) tools and learning resources f
 <a href="https://captadel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-captadel-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-captadel-light.svg" width="32%" alt="Captain Adel: Bilingual learning assistant with source citations and flight maths (captadel.com)"></picture></a>
 <a href="https://gallery.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-gallery-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-gallery-light.svg" width="32%" alt="Gallery: Aviation learning graphics, artwork, wallpapers and video (gallery.flygaca.com)"></picture></a>
 <a href="https://c172.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-c172-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-c172-light.svg" width="32%" alt="C172: Educational 3D model of a 1979 Cessna 172N (c172.flygaca.com)"></picture></a>
+<a href="https://airport.flygaca.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-airport-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-airport-light.svg" width="32%" alt="Aerodrome Atlas: Saudi aerodromes, one card each, from AIP AD 2. Not for navigation (airport.flygaca.com)"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-airspace-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-airspace-light.svg" width="32%" alt="Airspace: Saudi airspace learning resource (In preparation)"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-flightbag-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-flightbag-light.svg" width="32%" alt="FlightBag: English–Arabic pilot study companion (In preparation)"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-ios-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-ios-light.svg" width="32%" alt="iOS apps: Native iOS study apps (In testing)"></picture>
+<a href="https://github.com/FlyGACA/scout"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-scout-dark.svg"><img src="https://raw.githubusercontent.com/FlyGACA/.github/main/profile/assets/card-scout-light.svg" width="32%" alt="Scout: Claude Code and ad review tooling (open source)"></picture></a>
 
 </div>
 
-Use FlyGACA for regulatory study, Captain Adel for bilingual questions with source citations, Gallery for aviation learning graphics and artwork, and C172 for the educational 3D aircraft model. The **Private Pilot Handbook** (PPL), in English and Arabic, is an editorial draft inside FlightBag.
+Use FlyGACA for regulatory study, Captain Adel for bilingual questions with source citations, Gallery for aviation learning graphics and artwork, C172 for the educational 3D aircraft model, and the Aerodrome Atlas for Saudi aerodromes, one card each (not for navigation). The **Private Pilot Handbook** (PPL), in English and Arabic, is an editorial draft inside FlightBag.
 
 <div dir="rtl" align="right">
 
-اختر فلاي قاكا لدراسة اللوائح، أو كابتن عادل للأسئلة بالعربية والإنجليزية، أو المعرض لاستكشاف المواد البصرية، أو C172 لنموذج الطائرة التعليمي ثلاثي الأبعاد. دليل الطيار الخاص مسودة تحريرية بالعربية والإنجليزية.
+اختر فلاي قاكا لدراسة اللوائح، أو كابتن عادل للأسئلة بالعربية والإنجليزية، أو المعرض لاستكشاف المواد البصرية، أو C172 لنموذج الطائرة التعليمي ثلاثي الأبعاد، أو أطلس المطارات لمطارات المملكة، لكل مطار بطاقة (ليس للملاحة). دليل الطيار الخاص مسودة تحريرية بالعربية والإنجليزية.
 
 - **فلاي قاكا**: منصة تعليمية للطيران بالعربية والإنجليزية للطيارين والطلاب.
 - **كابتن عادل**: مساعد تعليمي يجيب من نص اللائحة نفسه مع رقم المادة، أو يعتذر.
 - **C172**: توأم رقمي تعليمي لطائرة سيسنا 172N بأشكال كتاب ودليل تدريب بالعربية والإنجليزية.
+- **أطلس المطارات**: مطارات المملكة العربية السعودية، لكل مطار بطاقة من الجزء AD 2 في دليل الطيران (AIP)، وليس للملاحة.
+- **المجال الجوي (Airspace)**: مورد تعليمي عن المجال الجوي السعودي، قيد الإعداد.
 - **حقيبة الطيار (FlightBag)**: رفيق دراسة للطيارين بالعربية والإنجليزية، قيد الإعداد.
 - **تطبيقات iOS**: تطبيقات دراسة أصلية، قيد الاختبار.
+- **سكاوت (Scout)**: أدوات Claude Code ومراجعة الإعلانات للفريق، مفتوحة المصدر.
+
+</div>
+
+## Also from our team · من أعمالنا أيضاً
+
+<a href="https://sharrafona.com"><img src="https://img.shields.io/badge/visit-sharrafona.com-3f9c9a?style=for-the-badge" alt="visit: sharrafona.com"></a>
+
+**Sharrafona** ([sharrafona.com](https://sharrafona.com)): digital invitations for weddings and other occasions in Saudi Arabia.
+
+<div dir="rtl" align="right">
+
+**شرّفونا** ([sharrafona.com](https://sharrafona.com)): دعوات إلكترونية للزواج والمناسبات في السعودية.
 
 </div>
 
