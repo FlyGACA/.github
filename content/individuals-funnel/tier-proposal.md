@@ -1,6 +1,7 @@
 # Tier and price proposal
 
 **Status:** draft v1 for owner approval. Nothing here is live; payments stay in Moyasar test mode.
+**Superseded on 2026-12-16:** the owner adopted ladder v2 (FlyGACA/Office decision log, DEC-027). The price card of record is `03-finance/monetization.md` in FlyGACA/Office. What changed against this draft: the standalone question-bank subscription (49 per month, 399 per year) is retired; the launch price applies to All Levels only (1,199 for the first 100 buyers or 14 days) and the other tiers sell at list price; All Levels renews at 799; a plain Pro plan (39 per month, 299 per year) no longer opens question banks; Captain Adel answers are limited to 60 a day on All Levels. The open owner decisions listed below are answered by that record. This file is kept as the proposal it was; nothing here is live.
 **Author:** Brand. **Approvers:** owner (prices, discounts, usage limits).
 
 
