@@ -47,6 +47,29 @@ test('no workflow-wide write permission in the content gate', () => {
   assert.match(header, /permissions:\s*\n\s+contents:\s*read/);
 });
 
+// actions/checkout keeps the job's GITHUB_TOKEN in the repository's git config unless told not to.
+// No job here runs git against the remote after checkout, and the AI review job must hold no GitHub token at all.
+test('no checkout leaves the GitHub token in the git config', () => {
+  let seen = 0;
+  for (const [file, text] of [['qoder-gate.yml', GATE], ['starter-kit.yml', STARTER],
+    ...TEMPLATES.map((t, i) => [`template ${i}`, t])]) {
+    const lines = text.split('\n');
+    lines.forEach((line, i) => {
+      if (!/-\s+uses:\s+actions\/checkout@/.test(line)) return;
+      seen += 1;
+      const indent = line.match(/^\s*/)[0].length;
+      const step = [];
+      for (let j = i + 1; j < lines.length; j += 1) {
+        if (lines[j].trim() !== '' && lines[j].match(/^\s*/)[0].length <= indent) break;
+        step.push(lines[j]);
+      }
+      assert.match(step.join('\n'), /^\s+persist-credentials:\s*false\s*$/m,
+        `${file}:${i + 1}: checkout must set persist-credentials: false`);
+    });
+  }
+  assert.equal(seen, 6, 'expected six checkout steps across the workflows and the templates');
+});
+
 test('the gate and link jobs hold no more than they need', () => {
   const gate = section(GATE, 'gate');
   assert.match(gate, /contents:\s*read/);
