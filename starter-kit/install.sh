@@ -25,7 +25,8 @@ case "$branch" in *[!A-Za-z0-9._/-]*|"") echo "--branch has characters a branch 
 added=0; skipped=0
 put() { # put <source file> <path relative to the target>
   local dest="$target/$2"
-  if [ -e "$dest" ]; then echo "skip   $2 (already there)"; skipped=$((skipped + 1)); return; fi
+  # -L as well: -e is false for a symlink whose target is missing, and cp would then write through it.
+  if [ -e "$dest" ] || [ -L "$dest" ]; then echo "skip   $2 (already there)"; skipped=$((skipped + 1)); return; fi
   mkdir -p "$(dirname "$dest")"; cp -p "$1" "$dest"; echo "add    $2"; added=$((added + 1))
 }
 
@@ -37,7 +38,8 @@ done < <(cd "$here/files" && find . -type f | sed 's#^\./##' | LC_ALL=C sort)
 
 if [ -n "$stack" ]; then
   tmp="$(mktemp)"; trap 'rm -f "$tmp"' EXIT
-  sed "s/[\$]default-branch/$branch/g" "$here/../workflow-templates/$stack-ci.yml" > "$tmp"
+  # "|" as the delimiter: a branch name may hold "/" (release/1.0) but, after the check above, never "|", "&" or "\".
+  sed "s|[\$]default-branch|$branch|g" "$here/../workflow-templates/$stack-ci.yml" > "$tmp"
   put "$tmp" ".github/workflows/ci.yml"
 fi
 
@@ -45,7 +47,11 @@ fi
 touch "$target/.gitignore"
 while IFS= read -r line; do
   [ -n "$line" ] || continue
-  grep -qxF -- "$line" "$target/.gitignore" || { printf '%s\n' "$line" >> "$target/.gitignore"; echo "add    .gitignore: $line"; }
+  # Compare without carriage returns, so a line in a CRLF file counts as already there.
+  tr -d '\r' < "$target/.gitignore" | grep -qxF -- "$line" && continue
+  # A last line with no newline would be glued to the one added here, and stop ignoring what it ignored.
+  if [ -s "$target/.gitignore" ] && [ -n "$(tail -c 1 "$target/.gitignore")" ]; then printf '\n' >> "$target/.gitignore"; fi
+  printf '%s\n' "$line" >> "$target/.gitignore"; echo "add    .gitignore: $line"
 done < "$here/files/gitignore.additions"
 
 echo

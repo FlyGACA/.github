@@ -36,6 +36,28 @@ mkdir "$tmp/repo2"; echo "mine" > "$tmp/repo2/CLAUDE.md"; printf 'node_modules/\
 head -1 "$tmp/repo2/.gitignore" | grep -qx 'node_modules/' || fail ".gitignore was reordered"
 ok "existing files are kept"
 
+# 3b. .gitignore edge cases: a last line with no newline, CRLF line endings, a dangling symlink in the way
+mkdir "$tmp/repo3"; printf 'node_modules/\n.env' > "$tmp/repo3/.gitignore"
+"$here/install.sh" "$tmp/repo3" > /dev/null
+grep -qx '\.env' "$tmp/repo3/.gitignore" || fail "the last .gitignore line was glued to an added line"
+grep -qx 'CLAUDE.local.md' "$tmp/repo3/.gitignore" || fail ".gitignore lines after an unterminated last line"
+[ "$(wc -l < "$tmp/repo3/.gitignore" | tr -d ' ')" = 4 ] || fail ".gitignore should have exactly four lines"
+mkdir "$tmp/repo4"; printf 'CLAUDE.local.md\r\n.claude/settings.local.json\r\n' > "$tmp/repo4/.gitignore"
+cp "$tmp/repo4/.gitignore" "$tmp/gitignore.crlf"
+"$here/install.sh" "$tmp/repo4" > /dev/null
+cmp -s "$tmp/gitignore.crlf" "$tmp/repo4/.gitignore" || fail "a CRLF .gitignore that has the lines was changed"
+mkdir "$tmp/repo5"; ln -s "$tmp/outside-the-repo.md" "$tmp/repo5/CLAUDE.md"
+"$here/install.sh" "$tmp/repo5" > "$tmp/install5.log"
+[ ! -e "$tmp/outside-the-repo.md" ] || fail "the installer wrote through a dangling symlink"
+grep -q '^skip   CLAUDE.md' "$tmp/install5.log" || fail "a dangling symlink was not reported as skipped"
+ok ".gitignore and symlink edge cases"
+
+# 3c. a branch name with a slash reaches the CI workflow
+mkdir "$tmp/repo6"
+"$here/install.sh" "$tmp/repo6" --stack python --branch release/1.0 > /dev/null || fail "a branch name with a slash broke the install"
+grep -q 'branches: \[release/1.0\]' "$tmp/repo6/.github/workflows/ci.yml" || fail "--branch release/1.0 was not applied"
+ok "branch names with a slash"
+
 # 4. bad input is refused
 "$here/install.sh" "$tmp/nope" >/dev/null 2>&1 && fail "a missing target was accepted"
 "$here/install.sh" "$tmp/repo" --stack ruby >/dev/null 2>&1 && fail "an unknown stack was accepted"
@@ -48,6 +70,79 @@ run() { printf '%s' "$(jq -n --arg c "$1" '{tool_input:{command:$c}}')" | CLAUDE
 [ "$(run 'git push --force-with-lease origin claude/x')" = 0 ] || fail "hook blocked --force-with-lease"
 [ "$(run 'git push origin main')" = 2 ] || fail "hook allowed a push to main"
 [ "$(run 'git push -f origin claude/x')" = 2 ] || fail "hook allowed a force-push"
+# The same hook, with the project on main: a push that names no branch, or names HEAD, pushes main.
+mkdir "$tmp/onmain"; (cd "$tmp/onmain" && git init -q -b main .)
+run_on_main() { printf '%s' "$(jq -n --arg c "$1" '{tool_input:{command:$c}}')" | CLAUDE_PROJECT_DIR="$tmp/onmain" "$tmp/repo/.claude/hooks/guard-git.sh" 2>/dev/null && echo 0 || echo $?; }
+# One command per line; every push in a line is judged on its own arguments.
+while IFS= read -r c; do [ "$(run "$c")" = 0 ] || fail "on a feature branch the hook blocked: $c"; done <<'CASES'
+git push -u origin claude/x
+git push --force-with-lease origin claude/x
+git push --force-with-lease=claude/x origin claude/x
+git push --force-if-includes --force-with-lease origin claude/x
+git push
+git push origin HEAD
+git push -u origin HEAD 2>&1 | tail -5
+git commit -m "push the main button"
+git commit -m "docs: how to git push to a branch" && git push -u origin claude/x
+git push origin fix/main-menu
+git push origin claude/x:refs/heads/claude/x
+git stash push -m wip
+git push --tags origin claude/x
+git push --follow-tags -u origin docs/x
+git push -q -u origin claude/x > /dev/null 2>&1
+git status && git log --oneline main..HEAD
+git fetch origin main && git rebase origin/main
+git -C . push -u origin claude/x
+CASES
+while IFS= read -r c; do [ "$(run "$c")" = 2 ] || fail "on a feature branch the hook allowed: $c"; done <<'CASES'
+git push origin main
+git push origin master
+git push -f origin claude/x
+git push --force origin claude/x
+git push origin claude/x --force
+git push origin main && echo push done
+git push origin main; git stash push
+git add -A && git commit -m x && git push origin main
+git push origin HEAD:main
+git push origin HEAD:refs/heads/main
+git push origin +claude/x
+git push origin +HEAD:claude/x
+git push -uf origin claude/x
+git push -fu origin claude/x
+git push --force-if-includes --force origin claude/x
+git push --mirror origin
+git push --all origin
+git push origin "main"
+git push origin 'main'
+git push origin refs/heads/main
+git push origin claude/x:refs/heads/main
+git push --delete origin old
+git push origin -d old
+git push origin :old
+git push --prune origin
+git -C . push origin main
+git --no-pager push origin main
+cd sub && git push origin main
+(git push origin main)
+echo $(git push origin main)
+git push origin main>push.log
+git push origin claude/x && git push origin main
+CASES
+while IFS= read -r c; do [ "$(run_on_main "$c")" = 0 ] || fail "on main the hook blocked: $c"; done <<'CASES'
+git stash push
+git log origin/main --oneline
+CASES
+while IFS= read -r c; do [ "$(run_on_main "$c")" = 2 ] || fail "on main the hook allowed: $c"; done <<'CASES'
+git push
+git push origin
+git push -u origin
+git push 2>&1 | tail -5
+git push origin 2>/dev/null
+git push origin > /dev/null
+git push origin HEAD
+git push -u origin HEAD
+git push origin @
+CASES
 ok "the guard hook"
 
 # 6. the workflow parses and its stages are wired (stubbed agents)

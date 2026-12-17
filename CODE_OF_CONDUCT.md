@@ -23,3 +23,11 @@ Report concerns to **i@flygaca.com**. All reports are handled confidentially. Ma
 ## ميثاق السلوك
 
 نلتزم بالاحترام والمهنية في جميع النقاشات، ونقدّم الدقة والسلامة على كل شيء. للإبلاغ عن أي مخالفة: i@flygaca.com
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+Shared conduct standards for every FlyGACA repository, the welcoming community Vision 2030 wants Saudi technology to be known for.
+
+معايير سلوك مشتركة لكل مستودعات فلاي قاكا، مجتمع مرحب كما تريد رؤية 2030 أن تُعرف به التقنية السعودية.

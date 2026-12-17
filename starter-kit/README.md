@@ -35,3 +35,9 @@ starter-kit/selftest.sh     # needs bash, jq, node and python3 with PyYAML; CI r
 It installs the kit into scratch repositories and checks the result: the files, a second install changing nothing,
 existing files being kept, bad input being refused, the hook against pushes it must block and allow, the workflow's
 wiring with stubbed agents, and the workflow templates. It does not run the review workflow for real, because that spends agents.
+
+---
+
+🇸🇦 صنع في المملكة العربية السعودية
+
+A starter kit that lets a new FlyGACA repository begin with good habits on day one, the way Vision 2030 hopes every new Saudi venture can.

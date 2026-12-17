@@ -1,0 +1,15 @@
+# Code owners for FlyGACA/.github: review requests go to the Core team on every change.
+#
+# CODEOWNERS is NOT inherited by other repositories (unlike the community health
+# files here), so each repository carries its own copy; the starter kit is the
+# place to add one. Enforcement ("require review from code owners") comes from a
+# ruleset: active on public repositories today, on private ones once the
+# organization is on GitHub Team.
+*                     @FlyGACA/core
+/starter-kit/         @FlyGACA/core
+/workflow-templates/  @FlyGACA/core
+/rulesets/            @FlyGACA/core
+/.github/workflows/   @FlyGACA/core
+/profile/             @FlyGACA/content
+/CONTRIBUTING.md      @FlyGACA/content
+/SUPPORT.md           @FlyGACA/content
