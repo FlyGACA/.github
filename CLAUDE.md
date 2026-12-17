@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+The shared agent rules in `AGENTS.md` are imported here, so Claude Code loads them with this file:
+
+@AGENTS.md
+
 ## What this is
 
 The `FlyGACA/.github` repository: the organization profile (`profile/README.md`), the default community health files
