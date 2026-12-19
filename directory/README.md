@@ -8,9 +8,9 @@
 
 # The Fly GACA Family
 
-[![Content gate](https://github.com/FlyGACA/FlyGACA-Family/actions/workflows/qoder-gate.yml/badge.svg)](https://github.com/FlyGACA/FlyGACA-Family/actions/workflows/qoder-gate.yml)
+[![Content gate](https://github.com/FlyGACA/.github/actions/workflows/qoder-gate.yml/badge.svg)](https://github.com/FlyGACA/.github/actions/workflows/qoder-gate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
-[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen?logo=dependabot)](https://github.com/FlyGACA/FlyGACA-Family/network/updates)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen?logo=dependabot)](https://github.com/FlyGACA/.github/network/updates)
 
 **Find the right product, codebase and source of truth.**
 

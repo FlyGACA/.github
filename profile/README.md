@@ -77,7 +77,7 @@ Use FlyGACA for regulatory study, Captain Adel for bilingual questions with sour
 | Repository | What it is |
 | --- | --- |
 | [**C172**](https://github.com/FlyGACA/C172) | The Cessna 172N digital twin: Blender model, flight model, book figures and handbook |
-| [**scout**](https://github.com/FlyGACA/scout) | Claude Code setup, ad-operations guardrails and the content gate |
+| [**awesome-saudi-open-source**](https://github.com/FlyGACA/awesome-saudi-open-source) | A community list of open-source projects with Saudi context, including aviation and aerospace |
 | [**.github**](https://github.com/FlyGACA/.github) | This profile, the public ecosystem directory, the community health defaults, workflow templates and the starter kit |
 
 The [public repository directory](https://github.com/FlyGACA/.github/blob/main/directory/REPOSITORIES.md) identifies the purpose and lifecycle of each one. Product code stays private.
