@@ -9,7 +9,9 @@ The shared agent rules in `AGENTS.md` are imported here, so Claude Code loads th
 The `FlyGACA/.github` repository: the organization profile (`profile/README.md`), the default community health files
 every FlyGACA repository inherits (issue and pull request templates, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`,
 `SECURITY.md`, `SUPPORT.md`), starter workflows (`workflow-templates/`), the new-repository starter kit
-(`starter-kit/`) and a draft branch ruleset (`rulesets/`).
+(`starter-kit/`) and a draft branch ruleset (`rulesets/`). It also holds the public ecosystem
+directory in `directory/` (formerly the `FlyGACA-Family` repository): its README and `REPOSITORIES.md` are the
+single repository register, and the content gate checks them for the disclaimer, register columns and bilingual parity.
 
 ## This repository is public
 

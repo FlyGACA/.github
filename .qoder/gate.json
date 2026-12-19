@@ -1,0 +1,20 @@
+{
+  "profile": "github",
+  "label": "FlyGACA",
+  "requiredFiles": [
+    "README.md",
+    "LICENSE"
+  ],
+  "jsonFiles": [],
+  "readmeCheck": "scripts/check-readmes.mjs",
+  "markdownLinks": false,
+  "assetDirs": [
+    "directory/brand",
+    "directory/readme"
+  ],
+  "maxAssetKb": 1500,
+  "publicDir": null,
+  "scanDirs": [],
+  "requiredScripts": [],
+  "expectsNodeModules": false
+}
