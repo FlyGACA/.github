@@ -10,9 +10,9 @@ Audit that the repository's tracked inventory is internally consistent.
 
 ## Checks
 
-1. **Orphans** — tracked files under `brand/`, `public/` and `.github/readme/`
+1. **Orphans** — tracked files under `directory/brand/`, `public/` and `directory/readme/`
    that no markdown file references by path.
-2. **Brand marks** — every `brand/mark-*.png` file is referenced from at least
+2. **Brand marks** — every `directory/brand/mark-*.png` file is referenced from at least
    one markdown file.
 3. **Outline** — list the H1/H2 outline of each tracked markdown file.
 4. **Filenames** — report tracked files with spaces, uppercase extensions, or

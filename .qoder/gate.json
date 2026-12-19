@@ -1,16 +1,16 @@
 {
-  "profile": "family",
+  "profile": "github",
   "label": "FlyGACA",
   "requiredFiles": [
     "README.md",
     "LICENSE"
   ],
   "jsonFiles": [],
-  "readmeCheck": ".github/scripts/check-readmes.mjs",
+  "readmeCheck": "scripts/check-readmes.mjs",
   "markdownLinks": false,
   "assetDirs": [
-    "brand",
-    ".github/readme"
+    "directory/brand",
+    "directory/readme"
   ],
   "maxAssetKb": 1500,
   "publicDir": null,

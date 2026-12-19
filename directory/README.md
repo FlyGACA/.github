@@ -1,15 +1,15 @@
 <div align="center">
-<img src=".github/readme/hero.png" alt="Fly GACA ecosystem: a network of learning, study, support and planning icons above a coastal runway at sunset" width="560">
+<img src="readme/hero.png" alt="Fly GACA ecosystem: a network of learning, study, support and planning icons above a coastal runway at sunset" width="560">
 </div>
 
-![The Fly GACA Family](.github/readme/banner.png)
+![The Fly GACA Family](readme/banner.png)
 
 <a id="the-fly-gaca-family"></a>
 
 # The Fly GACA Family
 
 [![Content gate](https://github.com/FlyGACA/FlyGACA-Family/actions/workflows/qoder-gate.yml/badge.svg)](https://github.com/FlyGACA/FlyGACA-Family/actions/workflows/qoder-gate.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen?logo=dependabot)](https://github.com/FlyGACA/FlyGACA-Family/network/updates)
 
 **Find the right product, codebase and source of truth.**
@@ -32,7 +32,7 @@ The public directory for Fly GACA's aviation learning ecosystem. Start with the 
 > source; both apps cite it and defer to it.
 > Educational use only. Verify current official publications before relying on any aviation information.
 
-![FlyGACA-Family project overview: capabilities, source locations and verification](.github/readme/overview.svg)
+![FlyGACA-Family project overview: capabilities, source locations and verification](readme/overview.svg)
 
 <a id="choose-your-destination"></a>
 
@@ -186,7 +186,7 @@ Deployments, databases and inference providers can use different regions. Consul
 Run the dependency-free documentation check from the repository root:
 
 ```bash
-node .github/scripts/check-readmes.mjs
+node scripts/check-readmes.mjs
 ```
 
 It checks tracked README links to repository paths and sections on the same page. Review external URLs, screenshots and Mermaid diagrams separately. Update feature claims only when the source and release evidence support them. The [content gate workflow](.github/workflows/qoder-gate.yml) runs the same policy checks on every pull request.
@@ -201,7 +201,7 @@ Never open a public issue for a vulnerability: use this repository's **Security*
 
 ## Licence
 
-This directory's own text and scripts are released under the [MIT License](LICENSE). The falcon marks in `brand/` are FlyGACA's trademarks and are not covered by that licence; each linked repository carries its own licence.
+This directory's own text and scripts are released under the [MIT License](../LICENSE). The falcon marks in `brand/` are FlyGACA's trademarks and are not covered by that licence; each linked repository carries its own licence.
 
 ---
 
